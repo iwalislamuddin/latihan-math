@@ -1,0 +1,13 @@
+{
+  // Latihan EMC — Cloudflare Pages: halaman statis (public/) + Pages Functions (functions/) + database D1 (SQLite)
+  "name": "latihan-math",
+  "pages_build_output_dir": "./public",
+  "compatibility_date": "2026-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "latihan-emc",
+      "database_id": "026a752c-46b0-49d8-809c-2a655095b3d2"
+    }
+  ]
+}

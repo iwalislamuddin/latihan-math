@@ -1,0 +1,14 @@
+{
+  "name": "latihan-math",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Simulasi latihan soal kompetisi matematika EMC",
+  "scripts": {
+    "dev": "wrangler pages dev --port 8787",
+    "deploy": "wrangler pages deploy",
+    "test": "node tools/test-bank.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
