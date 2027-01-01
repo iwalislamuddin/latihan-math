@@ -242,9 +242,9 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 /* ---------- papan corat-coret ---------- */
 .pad { background: var(--card); border: 1px solid var(--line); display: flex; flex-direction: column; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 .pad.hidden { display: none; }
-.pad-bar { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); flex: none; }
+.pad-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; border-bottom: 1px solid var(--line); flex: none; }
 .pad-title { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); margin-right: 4px; }
-.pad-btn { min-width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font-weight: 800; font-size: 14.5px; padding: 0 12px; display: inline-grid; place-items: center; }
+.pad-btn { white-space: nowrap; min-width: 44px; height: 44px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); font-weight: 800; font-size: 14.5px; padding: 0 12px; display: inline-grid; place-items: center; }
 .pad-btn.col { padding: 0; }
 .pad-btn.col i { width: 22px; height: 22px; border-radius: 50%; display: block; }
 .pad-btn.on { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink) inset; }
@@ -257,7 +257,7 @@ body.quizzing .wrap { padding-bottom: 16px; }
 body.quizzing .pad { margin: 0 16px calc(96px + env(safe-area-inset-bottom)); border-radius: var(--radius); overflow: hidden; height: min(62vh, 640px); max-width: 728px; }
 @media (min-width: 760px) { body.quizzing .pad { margin-left: auto; margin-right: auto; } }
 /* samping halaman soal (tablet mendatar / laptop) */
-@media (min-width: 900px) and (orientation: landscape) {
+@media (orientation: landscape) {
   body.quizzing .wrap { margin: 0; width: 50%; max-width: none; padding-bottom: 96px; }
   body.quizzing .qnav { right: 50%; }
   body.quizzing .pad { position: fixed; top: 0; right: 0; bottom: 0; width: 50%; height: auto; max-width: none; margin: 0; border-radius: 0; border-width: 0 0 0 1px; padding-bottom: env(safe-area-inset-bottom); }
